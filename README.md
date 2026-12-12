@@ -1,2 +1,1 @@
-# cacador-promocoes
-Projeto pessoal que consulta preços de produtos no Mercado Livre e mostra promoções e quedas de preço em um painel web.
+O aplicativo é um projeto pessoal de monitoramento de preços. Ele vai consultar, pela API oficial, preços de produtos no Mercado Livre escolhidos pelo usuário, guardar o histórico e mostrar em um painel web as promoções e quedas de preço. Usará apenas acesso de leitura, sem publicar anúncios nem fazer compras.
